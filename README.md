@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Adarsh 👋
 
-<!--
-**adarsh-devop/adarsh-devop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 Who am I?
+I am a Full Stack Developer and a BCA student passionate about building web applications.
 
-Here are some ideas to get you started:
+## 🚀 What am I currently doing?
+I am currently building real-world projects using React, Node.js, and MongoDB, and improving my development skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ What tools do I use?
+- React.js  
+- Node.js  
+- MongoDB  
+- JavaScript, HTML, CSS  
+- Git & GitHub  
+
+## 📫 How to reach me?
+- Email: adarsh.k.devops@gmail.com  
+- LinkedIn: www.linkedin.com/in/adarsh-k-dev
